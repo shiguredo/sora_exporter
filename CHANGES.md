@@ -9,12 +9,24 @@
 - FIX
   - バグ修正
 
+## 2026.1.7
+
+**リリース日**: 2026-12-09
+
+- [UPDATE] go のバージョンを 1.26.12 に上げる
+  - @tnamao
+- [UPDATE] 依存パッケージを更新する
+  - prometheus/common 0.73.1 => 0.74.0
+  - prometheus/exporter-toolkit 0.20.0 => 0.21.0
+  - @tnamao
+
 ## 2026.1.6
 
 **リリース日**: 2026-11-11
 
+- [UPDATE] go のバージョンを 1.26.11 に上げる
+  - @tnamao
 - [UPDATE] 依存パッケージを更新する
-  - Go 1.26.10 => 1.26.11
   - prometheus/common 0.72.1 => 0.73.1
   - @tnamao
 
